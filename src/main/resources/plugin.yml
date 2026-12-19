@@ -1,7 +1,7 @@
 name: GodPets
 version: '${version}'
 main: net.kalob.GodPets.GodPetsPlugin
-api-version: '26.3'
+api-version: '26.4.1'
 description: Anything with a name tag can't die.
 author: PorterK
 website: https://github.com/PorterK/GodPets

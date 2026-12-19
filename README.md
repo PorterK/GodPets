@@ -1,12 +1,12 @@
 # GodPets
 
-A Paper plugin for **Minecraft 26.3**: anything with a name tag can't die. Name a mob and it's in god mode, immune to players, mobs, fire, lava, falling, drowning, explosions, everything. Named mobs can't be set on fire either.
+A Paper plugin for **Minecraft 26.4.1**: anything with a name tag can't die. Name a mob and it's in god mode, immune to players, mobs, fire, lava, falling, drowning, explosions, everything. Named mobs can't be set on fire either.
 
 ## Download
 
 **[⬇ GodPets.jar (latest build)](https://github.com/PorterK/GodPets/releases/download/latest/GodPets.jar)**
 
-Drop it into your server's `plugins/` folder and restart. You need Paper 26.3 running on Java 25.
+Drop it into your server's `plugins/` folder and restart. You need Paper 26.4.1 running on Java 25.
 
 ## Rules
 
@@ -39,4 +39,4 @@ disabled-worlds: []        # worlds where names don't protect
 ./gradlew build    # needs JDK 25 → build/libs/GodPets-<version>.jar
 ```
 
-GitHub Actions builds every push and tests it on a live Paper 26.3 server. Pushes to `main` update the **latest** release. Pushing a tag like `v1.0.1` creates a versioned release.
+GitHub Actions builds every push and tests it on a live Paper 26.4.1 server. Pushes to `main` update the **latest** release. Pushing a tag like `v1.0.1` creates a versioned release.
